@@ -1,6 +1,7 @@
 ---
 name: website-style-design
 description: Design or restyle public websites and landing pages using A1 Gallery's All view for broad visual inspiration, category-specific page structures, reusable website primitives, and coherent themes. Covers classic editorial and VC sites, product marketing, portfolios, shops, hospitality, and expressive brands. Use for website art direction, typography, imagery, layouts, or theming; not internal application dashboards, native mobile UI, or standalone posters.
+license: MIT
 metadata:
   author: Dom000
   source: https://github.com/Dom000/website-style-design

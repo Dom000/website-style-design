@@ -38,3 +38,7 @@ For example: "Use website-style-design to create a landing page for a neighbourh
 The skill uses [A1 Gallery](https://www.a1.gallery/) as a starting point for visual research. It isn't affiliated with A1 Gallery, and it doesn't include gallery screenshots, fonts or brand assets.
 
 It is for public websites, not internal dashboards, native mobile apps or standalone posters.
+
+## License
+
+[MIT](LICENSE) © 2026 Dom000
