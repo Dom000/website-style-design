@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Style & Theming"
+  short_description: "A1-inspired website styles, primitives, and themes"
+  default_prompt: "Use $website-style-design to create a visually compelling website direction with category-appropriate structure, distinctive typography, imagery, and a coherent theme."
